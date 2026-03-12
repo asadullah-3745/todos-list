@@ -4,8 +4,8 @@ dist/
 build/
 
 # Ignore environment variables
-.env
 
 # Ignore OS metadata
 .DS_Store
 Thumbs.db
+config.bat
